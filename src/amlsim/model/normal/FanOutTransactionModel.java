@@ -29,17 +29,17 @@ public class FanOutTransactionModel extends AbstractTransactionModel {
 
     @Override
     public void sendTransaction(long step) {
-        List<Account> dests = this.account.getBeneList();  // Destination accounts
-        int numDests = dests.size();
-        if(!isValidStep(step) || numDests == 0){  // No more destination accounts
+        List<Account> beneList = this.account.getBeneList();  // Destination accounts
+        int numBene = beneList.size();
+        if(!isValidStep(step) || numBene == 0){  // No more destination accounts
             return;
         }
-        if(index >= numDests){
+        if(index >= numBene){
             index = 0;
         }
 
         float amount = getTransactionAmount();
-        Account dest = dests.get(index);
+        Account dest = beneList.get(index);
         this.sendTransaction(step, amount, dest);
         index++;
     }
