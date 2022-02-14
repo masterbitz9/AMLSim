@@ -2,6 +2,7 @@
 Combine AMLSim outputs into a single dataset
 """
 
+import utils.session
 import os
 import sys
 from collections import Counter
@@ -11,6 +12,7 @@ import datetime
 from dateutil.parser import parse
 
 
+import utils.transport
 class Schema:
     def __init__(self, json_file, base_date):
         self._base_date = base_date
