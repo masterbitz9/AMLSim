@@ -41,7 +41,7 @@ public class Alert {
      */
     void addMember(Account acct){
         this.members.add(acct);
-        acct.addAlertGroup(this);
+        acct.addAlert(this);
     }
 
     /**
