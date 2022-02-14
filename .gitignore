@@ -24,8 +24,6 @@ hs_err_pid*
 *.iml
 
 # VS Code
-.vscode/
-.env
 
 # Temporal files
 tmp/
@@ -66,3 +64,5 @@ buildNumber.properties
 # another folder that is ignored by vscode
 .settings/
 
+config.bat
+node_modules
